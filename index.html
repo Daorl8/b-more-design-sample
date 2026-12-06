@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>비모어디자인 Be More Design | 천안 · 아산 아파트 인테리어</title>
+<meta name="description" content="충남 천안시 서북구 불당7길 33, 천안 · 아산 인테리어 비모어디자인. 거실 · 주방 · 욕실 · 현관 · 침실 주거공간 전체 · 부분 공사, 중문, 상업공간, 3D제안서." />
+<meta name="theme-color" content="#FFFFFF" />
+<link rel="canonical" href="https://b-more-design-sample.lgt3232.workers.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="비모어디자인" />
+<meta property="og:title" content="비모어디자인 Be More Design · 천안 · 아산 인테리어" />
+<meta property="og:description" content="고객의 라이프 스타일에 맞춘 인테리어를 추구하는 비모어디자인 입니다." />
+<meta property="og:url" content="https://b-more-design-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://b-more-design-sample.lgt3232.workers.dev/og-bm.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.png" type="image/png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "비모어디자인",
+  "alternateName": "Be More Design",
+  "url": "https://b-more-design-sample.lgt3232.workers.dev/",
+  "image": "https://b-more-design-sample.lgt3232.workers.dev/og-bm.jpg",
+  "telephone": "+82-70-4792-0537",
+  "address": { "@type": "PostalAddress", "streetAddress": "불당7길 33 1층 102호", "addressLocality": "천안시 서북구", "addressRegion": "충청남도", "addressCountry": "KR" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "08:30", "closes": "21:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/b_more_design", "https://blog.naver.com/b_more_design"]
+}
+</script>
+<link rel="preload" as="font" type="font/woff2" href="bm-pretendard-v01.woff2" crossorigin />
+<script>document.documentElement.className+=' js';</script>
+<style>
+@font-face{ font-family:"BM Serif"; font-style:normal; font-weight:400; font-display:swap; src:url("bm-gilda-v01.woff2") format("woff2"); }
+@font-face{ font-family:"BM Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("bm-pretendard-v01.woff2") format("woff2"); }
+
+/* 비모어디자인 · "Gallery House" — 넓은 여백 + 화면 폭 사진 · 흰 바탕 + 먹색 · 영문 세리프 Gilda Display */
+:root{
+  --bg:#FFFFFF;
+  --band:#F4F4F4;
+  --ink:#1A1A1A;
+  --soft:#606060;       /* 흰 6.2 · 띠 5.7 */
+  --line:#E2E2E2;
+  --serif:"BM Serif", "BM Sans", serif;
+  --sans:"BM Sans", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --r:2px;
+  --gut:clamp(20px,5vw,72px);
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; }
+body{ margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.85; letter-spacing:-.01em; word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased; }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; text-decoration:none; }
+p{ margin:0; }
+h1,h2,h3{ margin:0; }
+button{ font:inherit; color:inherit; }
+.nw{ white-space:nowrap; }
+.wrap{ width:100%; max-width:1320px; margin:0 auto; padding:0 var(--gut); }
+section[id]{ scroll-margin-top:112px; }
+:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+.skip{ position:absolute; left:-9999px; top:8px; background:var(--ink); color:#fff; padding:8px 12px; z-index:300; }
+.skip:focus{ left:8px; }
+
+/* 버튼 */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:.8em 1.5em; border:1px solid var(--ink); border-radius:var(--r); font-size:.95rem; font-weight:600; transition:background .25s ease, color .25s ease; }
+.btn.solid{ background:var(--ink); color:#fff; }
+.btn.line{ background:transparent; color:var(--ink); }
+.btn svg{ width:17px; height:17px; flex:none; }
+@media (hover:hover){ .btn.solid:hover{ background:var(--bg); color:var(--ink); } .btn.line:hover{ background:var(--ink); color:#fff; } }
+.btns{ display:flex; flex-wrap:wrap; gap:10px; }
+
+/* 헤더 */
+.site-head{ position:sticky; top:0; z-index:50; background:var(--bg); border-bottom:1px solid var(--line); }
+.site-head .bar{ display:flex; align-items:center; justify-content:space-between; gap:16px; height:66px; }
+.logo{ font-family:var(--serif); font-size:1.35rem; letter-spacing:.02em; white-space:nowrap; line-height:1; }
+.logo small{ font-family:var(--sans); font-size:.76rem; color:var(--soft); margin-left:10px; letter-spacing:0; }
+.nav{ display:flex; align-items:center; gap:clamp(16px,2vw,32px); }
+.nav a:not(.btn){ font-family:var(--serif); font-size:1.02rem; white-space:nowrap; }
+@media (hover:hover){ .nav a:not(.btn):hover{ box-shadow:inset 0 -1px 0 var(--ink); } }
+.nav .btn{ min-height:40px; padding:.45em 1em; font-size:.86rem; white-space:nowrap; }
+.snav{ display:flex; gap:18px; overflow-x:auto; padding:0 var(--gut) 10px; scrollbar-width:none; }
+.snav::-webkit-scrollbar{ display:none; }
+.snav a{ flex:none; font-family:var(--serif); font-size:1rem; }
+
+/* 히어로 */
+.hero .top{ display:grid; gap:22px; padding-top:clamp(44px,7vw,104px); padding-bottom:clamp(32px,4.5vw,56px); align-items:end; }
+.eyebrow{ font-size:.8rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--soft); }
+.hero h1{ margin-top:14px; font-family:var(--serif); font-weight:400; font-size:clamp(3rem,10.5vw,8.4rem); line-height:.98; letter-spacing:-.015em; }
+.hero .en{ font-family:var(--serif); font-size:clamp(1.05rem,2vw,1.3rem); line-height:1.5; }
+.hero .lead{ margin-top:12px; color:var(--soft); max-width:30em; text-wrap:balance; }
+.hero .btns{ margin-top:24px; }
+.bleed{ margin:0; }
+.bleed img{ width:100%; height:clamp(320px,62vw,86vh); object-fit:cover; }
+.bleed figcaption{ padding:10px var(--gut) 0; font-size:.84rem; color:var(--soft); }
+
+/* 섹션 머리 */
+.sec{ padding:clamp(96px,12vw,160px) 0 0; }
+.band{ background:var(--band); padding-bottom:clamp(96px,12vw,160px); margin-top:clamp(96px,12vw,160px); }
+.head{ display:grid; gap:12px; margin-bottom:clamp(32px,5vw,64px); }
+.head .no{ font-size:.8rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--soft); }
+.head h2{ font-family:var(--serif); font-weight:400; font-size:clamp(2.5rem,6.6vw,5rem); line-height:1.02; text-wrap:balance; }
+.head p:not([class]){ color:var(--soft); max-width:36em; text-wrap:balance; }
+
+/* 생각 */
+.think{ display:grid; gap:36px; }
+.think .big{ font-size:clamp(1.45rem,3.6vw,2.3rem); font-weight:600; line-height:1.45; letter-spacing:-.03em; text-wrap:balance; }
+.think .body p:not([class]){ color:var(--soft); text-wrap:pretty; }
+.think .body p + p{ margin-top:16px; }
+.think .ask{ margin-top:28px; padding-top:24px; border-top:1px solid var(--ink); font-family:var(--sans); font-size:clamp(1.1rem,2.4vw,1.35rem); font-weight:600; line-height:1.6; text-wrap:balance; }
+
+/* 공간 */
+.room{ margin-top:clamp(72px,9vw,120px); }
+.room:first-of-type{ margin-top:0; }
+.room-head{ display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding-bottom:14px; margin-bottom:16px; border-bottom:1px solid var(--ink); }
+.room-head h3{ font-family:var(--serif); font-weight:400; font-size:clamp(1.8rem,4vw,2.8rem); line-height:1.05; }
+.room-head span{ font-size:.9rem; font-weight:600; color:var(--soft); white-space:nowrap; }
+.room .wide{ margin:0; }
+.room .wide img{ width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:var(--r); }
+.room .pair{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:10px; }
+.room .pair img{ width:100%; aspect-ratio:3/2; object-fit:cover; border-radius:var(--r); }
+.room.tall .pair img{ aspect-ratio:4/5; }
+.room-note{ margin-top:clamp(40px,5vw,64px); font-size:.92rem; color:var(--soft); }
+.room-note a{ text-decoration:underline; text-decoration-color:var(--ink); text-underline-offset:3px; }
+
+/* 영상 */
+.yt{ position:relative; aspect-ratio:16/9; overflow:hidden; background:#000 center/cover no-repeat; border-radius:var(--r); cursor:pointer; }
+.yt iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; z-index:3; }
+.yt::after{ content:""; position:absolute; inset:0; background:rgba(0,0,0,.26); z-index:1; }
+.yt .play{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:84px; height:60px; border:1px solid #fff; border-radius:var(--r); z-index:2; display:grid; place-items:center; transition:background .25s ease; }
+.yt .play::after{ content:""; border-left:18px solid #fff; border-top:11px solid transparent; border-bottom:11px solid transparent; margin-left:5px; }
+@media (hover:hover){ .yt:hover .play{ background:rgba(255,255,255,.16); } }
+.yt-sound{ position:absolute; left:14px; bottom:14px; z-index:4; display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:.5em 1em; background:#fff; color:var(--ink); border:1px solid var(--ink); border-radius:var(--r); font-size:.88rem; font-weight:700; cursor:pointer; }
+.yt-sound svg{ width:16px; height:16px; }
+@media (hover:hover){ .yt-sound:hover{ background:var(--ink); color:#fff; } }
+.yt-sound:focus-visible{ outline-color:#fff; }
+.yt-cap{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 16px; margin-top:12px; font-size:.9rem; color:var(--soft); }
+.yt-cap b{ color:var(--ink); font-weight:600; }
+.yt-cap a{ text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px; }
+
+/* 범위 */
+.scope{ display:grid; gap:36px; align-items:start; }
+.cats{ list-style:none; margin:0; padding:0; border-top:1px solid var(--ink); }
+.cats li{ display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding:16px 0; border-bottom:1px solid #D4D4D4; }
+.cats b{ font-weight:600; font-size:1.05rem; }
+.cats span{ font-family:var(--serif); color:var(--soft); white-space:nowrap; }
+.area{ margin-top:20px; font-weight:600; }
+.promise{ list-style:none; margin:0; padding:0; }
+.promise li{ padding:14px 0 14px 22px; border-bottom:1px solid #D4D4D4; position:relative; color:var(--soft); text-wrap:balance; }
+.promise li::before{ content:""; position:absolute; left:0; top:1.55em; width:10px; height:1px; background:var(--ink); }
+.promise li:first-child{ border-top:1px solid var(--ink); }
+.promise .en-line{ font-family:var(--serif); color:var(--ink); font-size:1.08rem; }
+.render{ margin:28px 0 0; }
+.render img{ width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:var(--r); }
+.render figcaption{ margin-top:8px; font-size:.84rem; color:var(--soft); }
+
+/* 문의 */
+.contact{ display:grid; gap:36px; align-items:start; }
+.big-tel{ display:inline-block; margin-top:4px; padding-bottom:4px; font-family:var(--serif); font-size:clamp(2.2rem,6.6vw,3.8rem); line-height:1.1; border-bottom:1px solid var(--ink); }
+.contact .btns{ margin-top:24px; }
+.links{ list-style:none; margin:28px 0 0; padding:0; border-top:1px solid var(--ink); }
+.links li{ margin:0; }
+.links a{ display:flex; align-items:baseline; justify-content:space-between; gap:12px; min-height:52px; padding:14px 0; border-bottom:1px solid var(--line); }
+.links b{ font-weight:600; }
+.links span{ font-size:.88rem; color:var(--soft); white-space:nowrap; }
+.links span::after{ content:" ↗"; }
+@media (hover:hover){ .links a:hover b{ text-decoration:underline; text-underline-offset:3px; } }
+.info{ margin:0; border-top:1px solid var(--ink); }
+.info .row{ display:grid; grid-template-columns:84px 1fr; gap:12px; padding:14px 0; border-bottom:1px solid var(--line); align-items:baseline; }
+.info dt{ font-family:var(--serif); font-size:1.02rem; }
+.info dd{ margin:0; text-wrap:balance; }
+.info dd small{ display:block; margin-top:2px; font-size:.9rem; color:var(--soft); }
+.mapframe{ width:100%; aspect-ratio:16/10; border:0; display:block; background:var(--band); border-radius:var(--r); margin-top:clamp(28px,4vw,40px); }
+
+/* 푸터 */
+.foot{ margin-top:clamp(96px,12vw,150px); border-top:1px solid var(--ink); padding:40px 0 120px; font-size:.86rem; color:var(--soft); }
+.foot .wrap{ display:grid; gap:6px; }
+.foot .logo{ color:var(--ink); margin-bottom:10px; }
+.foot a{ text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px; }
+
+/* 하단 바 */
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:1.4fr 1fr 1fr; background:var(--ink); padding-bottom:env(safe-area-inset-bottom); }
+.quick a{ color:#fff; text-align:center; padding:16px 6px; font-size:.92rem; font-weight:600; border-left:1px solid #3A3A3A; }
+.quick a:first-child{ border-left:0; background:var(--bg); color:var(--ink); border-top:1px solid var(--ink); }
+.quick :focus-visible{ outline-color:#fff; outline-offset:-4px; }
+
+/* 리빌 */
+.js .reveal{ opacity:0; transform:translateY(28px); transition:opacity .9s cubic-bezier(.22,.61,.36,1), transform .9s cubic-bezier(.22,.61,.36,1); transition-delay:var(--d,0s); }
+.js .reveal.is-in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s ease; } }
+@media print{ .js .reveal{ opacity:1; transform:none; } }
+
+@media (min-width:900px){
+  section[id]{ scroll-margin-top:78px; }
+  .snav{ display:none; }
+  .hero .top{ grid-template-columns:1.25fr .75fr; gap:clamp(40px,6vw,96px); }
+  .think{ grid-template-columns:.95fr 1.05fr; gap:clamp(48px,7vw,120px); align-items:start; }
+  .room .pair{ gap:16px; margin-top:16px; }
+  .scope{ grid-template-columns:1fr 1fr; gap:clamp(48px,7vw,120px); }
+  .contact{ grid-template-columns:.9fr 1.1fr; gap:clamp(48px,7vw,120px); }
+  .foot{ padding-bottom:44px; }
+  .quick{ display:none; }
+}
+@media (max-width:899.98px){ .nav a:not(.btn){ display:none; } }
+@media (max-width:399.98px){ .site-head .logo small{ display:none; } .snav{ gap:11px; } .snav a{ font-size:.9rem; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+</svg>
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="비모어디자인 처음으로">B’more design<small>비모어디자인</small></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#philosophy">Philosophy</a><a href="#rooms">Rooms</a><a href="#film">Film</a><a href="#scope">Scope</a><a href="#contact">Contact</a>
+      <a class="btn solid" href="tel:07047920537">견적 문의</a>
+    </nav>
+  </div>
+  <nav class="snav" aria-label="섹션 바로가기">
+    <a href="#philosophy">Philosophy</a><a href="#rooms">Rooms</a><a href="#film">Film</a><a href="#scope">Scope</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="wrap top">
+      <div class="reveal">
+        <p class="eyebrow">Cheonan · Asan interior</p>
+        <h1 id="hero-h">Be More Design</h1>
+      </div>
+      <div class="reveal">
+        <p class="en">Be better home, Be better life style, Be more design.</p>
+        <p class="lead">고객의 라이프 스타일에 맞춘 인테리어를 추구하는 비모어디자인 입니다.</p>
+        <div class="btns">
+          <a class="btn solid" href="tel:07047920537"><svg aria-hidden="true"><use href="#i-phone"/></svg>견적 문의</a>
+          <a class="btn line" href="#rooms">공간 보기</a>
+        </div>
+      </div>
+    </div>
+    <figure class="bleed reveal">
+      <img src="bm-hero.webp" alt="창가에 흰 라운지 의자와 원형 테이블을 둔 거실" width="1440" height="810" fetchpriority="high" />
+    </figure>
+  </section>
+
+  <section class="sec" id="philosophy" aria-labelledby="philosophy-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">01 · Philosophy</p>
+        <h2 id="philosophy-h">Be more, for you</h2>
+      </div>
+      <div class="think">
+        <p class="big reveal">사소할지라도, 각자에게 중요한 포인트가 있다</p>
+        <div class="body reveal">
+          <p>더불어 똑같은 구조의 아파트일지라도 구성원, 크기, 구매가전, 설비 와 전기, 목공 등 사용자가 원하는 디자인은 천차만별입니다.</p>
+          <p>저희 비모어디자인 인테리어 는 인테리어 공사 또한 전문가가 보았을 때 정말 좋은 레이아웃, 고급 자재, 디테일한 시공이어도 사용자의 입맛에 맞지 않는 디자인은 디자이너의 욕심이라는 것을 잊지 않으려 노력합니다.</p>
+          <p class="ask">그렇기에 우리는 늘 "고객이 원하는 입맛이 무엇인지?" 고민합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="rooms" aria-labelledby="rooms-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">02 · Rooms</p>
+        <h2 id="rooms-h">Room by room</h2>
+      </div>
+
+      <article class="room" aria-labelledby="r-living">
+        <div class="room-head reveal"><h3 id="r-living">Living</h3><span>거실</span></div>
+        <figure class="wide reveal"><img loading="lazy" src="bm-living1.webp" alt="우드 바닥과 간접 조명이 이어진 넓은 거실" width="1440" height="810" /></figure>
+        <div class="pair">
+          <img class="reveal" loading="lazy" src="bm-living2.webp" alt="주방과 다이닝이 이어지는 밝은 공간" width="900" height="600" />
+          <img class="reveal" loading="lazy" src="bm-living3.webp" alt="대리석 무늬 벽에 TV를 건 거실" width="900" height="600" />
+        </div>
+      </article>
+
+      <article class="room" aria-labelledby="r-kitchen">
+        <div class="room-head reveal"><h3 id="r-kitchen">Kitchen &amp; dining</h3><span>주방 · 다이닝</span></div>
+        <figure class="wide reveal"><img loading="lazy" src="bm-kitchen1.webp" alt="펜던트 조명 아래 원목 식탁이 놓인 주방" width="1440" height="810" /></figure>
+        <div class="pair">
+          <img class="reveal" loading="lazy" src="bm-kitchen2.webp" alt="우드 상부장과 간접 조명이 들어간 주방" width="900" height="600" />
+          <img class="reveal" loading="lazy" src="bm-kitchen3.webp" alt="창가에 원형 식탁을 둔 다이닝" width="900" height="600" />
+        </div>
+      </article>
+
+      <article class="room tall" aria-labelledby="r-bath">
+        <div class="room-head reveal"><h3 id="r-bath">Bath</h3><span>욕실</span></div>
+        <figure class="wide reveal"><img loading="lazy" src="bm-bath1.webp" alt="푸른 대리석 벽과 검은 수전이 있는 욕실" width="1080" height="607" /></figure>
+        <div class="pair">
+          <img class="reveal" loading="lazy" src="bm-bath2.webp" alt="대리석 상판과 조명 거울이 있는 세면대" width="800" height="1000" />
+          <img class="reveal" loading="lazy" src="bm-bath3.webp" alt="회색 타일로 마감한 샤워 공간" width="800" height="1000" />
+        </div>
+      </article>
+
+      <article class="room tall" aria-labelledby="r-entry">
+        <div class="room-head reveal"><h3 id="r-entry">Entrance &amp; hall</h3><span>현관 · 복도</span></div>
+        <figure class="wide reveal"><img loading="lazy" src="bm-entry1.webp" alt="우드 수납장과 벤치가 있는 현관" width="1440" height="810" /></figure>
+        <div class="pair">
+          <img class="reveal" loading="lazy" src="bm-entry2.webp" alt="대리석 무늬 패널을 세운 복도 벽" width="800" height="1000" />
+          <img class="reveal" loading="lazy" src="bm-entry3.webp" alt="벽 조명과 우드 선반이 들어간 복도" width="800" height="1000" />
+        </div>
+      </article>
+
+      <article class="room tall" aria-labelledby="r-bed">
+        <div class="room-head reveal"><h3 id="r-bed">Bedroom</h3><span>침실</span></div>
+        <figure class="wide reveal"><img loading="lazy" src="bm-bed1.webp" alt="침대 위 벽에 간접 조명 선반을 넣은 침실" width="1440" height="810" /></figure>
+        <div class="pair">
+          <img class="reveal" loading="lazy" src="bm-bed2.webp" alt="창가에 침대와 수납장을 둔 아이 방" width="768" height="960" />
+          <img class="reveal" loading="lazy" src="bm-bed3.webp" alt="조명 아래 작은 오브제를 둔 방 모서리" width="768" height="960" />
+        </div>
+      </article>
+
+      <p class="room-note reveal">더 많은 시공 사례는 <a href="https://blog.naver.com/b_more_design" target="_blank" rel="noopener">네이버 블로그</a>와 <a href="https://www.instagram.com/b_more_design" target="_blank" rel="noopener">인스타그램 @b_more_design</a>에서 <span class="nw">볼 수 있어요.</span></p>
+    </div>
+  </section>
+
+  <section class="sec" id="film" aria-labelledby="film-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">03 · Film</p>
+        <h2 id="film-h">On site</h2>
+      </div>
+      <div class="yt reveal" id="yt" data-id="ZBTk2tCUHdM" role="button" tabindex="0" aria-label="비모어디자인 유튜브 영상 재생 · 인테리어 사장님은 현장에서 뭘 확인할까?" style="background-image:url('bm-film.webp')"><span class="play" aria-hidden="true"></span></div>
+      <p class="yt-cap reveal"><b>인테리어 사장님은 현장에서 뭘 확인할까?｜시공 점검부터 오픈하우스 준비까지</b><a href="https://youtube.com/@%EB%B9%84%EB%AA%A8%EC%96%B4%EB%94%94%EC%9E%90%EC%9D%B8" target="_blank" rel="noopener">비모어디자인 유튜브</a></p>
+    </div>
+  </section>
+
+  <section class="sec band" id="scope" aria-labelledby="scope-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">04 · Scope</p>
+        <h2 id="scope-h">What we do</h2>
+      </div>
+      <div class="scope">
+        <div class="reveal">
+          <ul class="cats" aria-label="공사 범위">
+            <li><b>주거공간</b><span>Home</span></li>
+            <li><b>부분공사</b><span>Partial</span></li>
+            <li><b>단품공사</b><span>Single item</span></li>
+            <li><b>중문</b><span>Inner door</span></li>
+            <li><b>상업공간</b><span>Commercial</span></li>
+            <li><b>3D제안서</b><span>3D proposal</span></li>
+          </ul>
+          <p class="area">천안 아산 배방 탕정 신창 인테리어</p>
+        </div>
+        <div class="reveal">
+          <ul class="promise">
+            <li>더 나은 디자인, 더 나은 인테리어, 더 나은 집 그리고 더 나은 라이프스타일을 창조합니다.</li>
+            <li>빠르게 변화하는 세상과 다양한 디자인 속에서 고객 맞춤형 디자인을 제안합니다.</li>
+            <li class="en-line">더 나은 설계, 공간, 라이프 스타일</li>
+          </ul>
+          <figure class="render">
+            <img loading="lazy" src="bm-3d.webp" alt="우드 천장과 라운드 식탁이 있는 거실 3D 제안 이미지" width="1440" height="810" />
+            <figcaption>3D제안서 · 시공 전 제안 이미지</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="contact">
+        <div class="reveal">
+          <div class="head">
+            <p class="no">05 · Contact</p>
+            <h2 id="contact-h">Visit the studio</h2>
+          </div>
+          <a class="big-tel" href="tel:07047920537">070-4792-0537</a>
+          <div class="btns">
+            <a class="btn solid" href="tel:07047920537"><svg aria-hidden="true"><use href="#i-phone"/></svg>견적 문의</a>
+            <a class="btn line" href="https://m.place.naver.com/place/1042741566/home" target="_blank" rel="noopener">네이버 플레이스</a>
+          </div>
+          <ul class="links" aria-label="채널">
+            <li><a href="https://blog.naver.com/b_more_design" target="_blank" rel="noopener"><b>네이버블로그</b><span>시공 사례</span></a></li>
+            <li><a href="https://www.instagram.com/b_more_design" target="_blank" rel="noopener"><b>인스타그램</b><span>@b_more_design</span></a></li>
+            <li><a href="https://youtube.com/@%EB%B9%84%EB%AA%A8%EC%96%B4%EB%94%94%EC%9E%90%EC%9D%B8" target="_blank" rel="noopener"><b>유튜브</b><span>YouTube</span></a></li>
+            <li><a href="https://ohou.se/experts/myhome/23337266" target="_blank" rel="noopener"><b>오늘의집</b><span>전문가 페이지</span></a></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <dl class="info">
+            <div class="row"><dt>Address</dt><dd>충남 천안시 서북구 불당7길 33 <span class="nw">1층 102호</span></dd></div>
+            <div class="row"><dt>Hours</dt><dd>매일 <span class="nw">08:30 - 21:00</span></dd></div>
+            <div class="row"><dt>Parking</dt><dd>주차가능 : 매장앞 1대 여유</dd></div>
+          </dl>
+          <div class="btns" style="margin-top:22px">
+            <a class="btn line" href="https://map.naver.com/p/entry/place/1042741566" target="_blank" rel="noopener">네이버 지도</a>
+          </div>
+          <iframe class="mapframe" src="https://www.google.com/maps?q=%EC%B6%A9%EB%82%A8%20%EC%B2%9C%EC%95%88%EC%8B%9C%20%EC%84%9C%EB%B6%81%EA%B5%AC%20%EB%B6%88%EB%8B%B97%EA%B8%B8%2033&amp;z=17&amp;output=embed" title="비모어디자인 위치 지도 · 충남 천안시 서북구 불당7길 33" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="logo">B’more design</p>
+    <p>비모어디자인 · 충남 천안시 서북구 불당7길 33 <span class="nw">1층 102호</span> · <a href="tel:07047920537">070-4792-0537</a></p>
+    <p><span class="nw"><a href="https://m.place.naver.com/place/1042741566/home" target="_blank" rel="noopener">네이버 플레이스</a></span> · <span class="nw"><a href="https://blog.naver.com/b_more_design" target="_blank" rel="noopener">네이버블로그</a></span> · <span class="nw"><a href="https://www.instagram.com/b_more_design" target="_blank" rel="noopener">@b_more_design</a></span></p>
+    <p>포트폴리오 저작권은 비모어디자인이 가지고 있습니다 · © 비모어디자인</p>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 연락">
+  <a href="tel:07047920537">견적 문의</a>
+  <a href="#rooms">공간 보기</a>
+  <a href="https://map.naver.com/p/entry/place/1042741566" target="_blank" rel="noopener">길찾기</a>
+</nav>
+
+<script>
+(function(){
+  /* 리빌 · 안전망은 화면에 들어온 것만(숨긴 탭 · IO 없음이면 전부) · 스크롤로 지나친 것 켜기 · 다 켜지면 감시 해제 */
+  var items=[].slice.call(document.querySelectorAll('.reveal'));
+  var show=function(el){ el.classList.add('is-in'); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); }, {threshold:.06});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(show); }
+  setTimeout(function(){
+    if(!('IntersectionObserver' in window) || document.visibilityState==='hidden'){ items.forEach(show); return; }
+    items.forEach(function(el){ if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } });
+  }, 2400);
+  var tk=false;
+  function onScroll(){ if(tk) return; tk=true; requestAnimationFrame(function(){ tk=false; var left=0; items.forEach(function(el){ if(el.classList.contains('is-in')) return; if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } else { left++; } }); if(!left){ window.removeEventListener('scroll',onScroll); } }); }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  [].slice.call(document.querySelectorAll('.pair')).forEach(function(g){
+    [].slice.call(g.querySelectorAll('.reveal')).forEach(function(el,i){ el.style.setProperty('--d', (i%2)*0.12+'s'); });
+  });
+
+  /* 유튜브 · 화면에 들어오면 무음 자동재생 + 「소리 켜고 보기」 버튼 · 누르면 소리 있는 영상으로 바꿔 처음부터(R-81) */
+  var yt=document.getElementById('yt');
+  if(yt){
+    var vid=yt.getAttribute('data-id'), ytMode='', ytFrame=null, ytBtn=null;
+    function ytSrc(muted){ return 'https://www.youtube-nocookie.com/embed/'+vid+'?rel=0&playsinline=1&autoplay=1'+(muted ? '&mute=1&loop=1&playlist='+vid : ''); }
+    function ytLoad(muted){
+      if(ytMode==='sound' || (muted && ytMode)) return;
+      var hadFocus=(document.activeElement===yt) || (!!ytBtn && document.activeElement===ytBtn);
+      if(!ytFrame){
+        ytFrame=document.createElement('iframe');
+        ytFrame.title='인테리어 사장님은 현장에서 뭘 확인할까? · 비모어디자인 유튜브'; ytFrame.allow='autoplay; encrypted-media; picture-in-picture'; ytFrame.setAttribute('allowfullscreen','');
+        yt.appendChild(ytFrame); yt.removeAttribute('role'); yt.removeAttribute('tabindex'); yt.removeAttribute('aria-label');
+      }
+      ytFrame.src=ytSrc(muted); ytMode=muted ? 'muted' : 'sound';
+      if(muted && !ytBtn){
+        ytBtn=document.createElement('button'); ytBtn.type='button'; ytBtn.className='yt-sound';
+        ytBtn.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg>소리 켜고 보기';
+        ytBtn.addEventListener('click',function(e){ e.stopPropagation(); ytLoad(false); });
+        yt.insertBefore(ytBtn, ytFrame);
+        if(hadFocus){ ytBtn.focus(); }
+      }
+      if(!muted && ytBtn){ ytBtn.remove(); ytBtn=null; }
+      if(!muted && hadFocus){ ytFrame.focus(); }
+    }
+    yt.addEventListener('click',function(){ if(!ytMode){ ytLoad(false); } });
+    yt.addEventListener('keydown',function(e){ if(!ytMode && (e.key==='Enter' || e.key===' ')){ e.preventDefault(); ytLoad(false); } });
+    if('IntersectionObserver' in window){
+      var yio=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ ytLoad(true); yio.disconnect(); } }); }, {threshold:.4});
+      yio.observe(yt);
+    }
+  }
+
+  /* 앵커 이동(R-25) */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var el=document.querySelector(id); if(!el) return;
+    e.preventDefault();
+    var head=document.querySelector('.site-head'); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(id!=='#top'){ if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); } }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
